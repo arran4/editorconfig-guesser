@@ -1,0 +1,14 @@
+-- config.json --
+{
+  "license": "MIT",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "dev-util"
+    }
+  }
+}
+-- adoption-blockers.txt --
+Discover ecguess from GoReleaser; select ARMv7 and decide new x86 support. Verify docs and runtime; wire release hook, register new receiver sources and retire old updater after verified publication.
